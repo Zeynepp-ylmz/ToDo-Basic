@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(206, 64, 161, 0.425);
+
+}
+
+
+.container {
+  background-color: rgb(196, 62, 191);
+  margin: 0px 500px;
+  border-style: outset;
+  border-radius: 30px;
+  padding-top: 20px;
+
+
+}
+
+.todo-create {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  width: 500px;
+  height: 75px;
+  padding-top: 50px;
+  margin-right: 50px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px
+}
+
+.text {
+  height: 20px;
+  width: 400px;
+  border: none;
+  border-bottom: 2px solid lightsalmon;
+  padding: 13px;
+  margin-right: 12px;
+  background-color: lemonchiffon;
+}
+
+.button {
+  margin: 10px;
+  padding: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  background: darksalmon;
+  cursor: pointer;
+}
+
+.todo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid lightsalmon;
+  margin: 5px 0;
+  padding: 10px;
+  width: 500px;
+  background-color: lemonchiffon;
+}
